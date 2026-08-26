@@ -19,3 +19,17 @@ jobs:
         run: swift build -c release
       - name: swift test
         run: swift test
+
+  linux:
+    # The commercially important claim is that this works away from a Mac, so it gets tested rather
+    # than assumed. Nothing here imports AppKit; the only macOS-specific thing is the clipboard,
+    # which shells out to /usr/bin/pbcopy at runtime, so `zen get --show` is the path off Apple.
+    name: Linux
+    runs-on: ubuntu-latest
+    container: swift:6.0
+    steps:
+      - uses: actions/checkout@v5
+      - name: swift build
+        run: swift build -c release
+      - name: swift test
+        run: swift test
