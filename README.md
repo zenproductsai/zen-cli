@@ -107,4 +107,4 @@ for what is most useful to us.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](LICENSE).
