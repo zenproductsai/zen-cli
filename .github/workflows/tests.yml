@@ -1,0 +1,21 @@
+name: Tests
+
+# The golden vectors run here too, not just in zen-vault-core, because this tool is the reason the
+# vectors exist: it sat two KDF tiers behind the app for months and no test went red.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  macos:
+    name: macOS
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: swift build
+        run: swift build -c release
+      - name: swift test
+        run: swift test
