@@ -1,6 +1,6 @@
 # zen
 
-Read a [Zen Passwords](https://www.zenproducts.ai/apps/zen-passwords) encrypted backup from the
+Read a [Zen Passwords](https://zenpasswords.com) encrypted backup from the
 terminal. No account, no network, no server.
 
 Your vault lives in your own iCloud or on your own device, and an exported backup is a single
